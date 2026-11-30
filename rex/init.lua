@@ -1,0 +1,45 @@
+-- Rex keybindings migrated from tmux, Ghostty and iTerm2.
+
+-- cmd+k clears the terminal; the session picker moves to shift+cmd+k.
+rex.bind("cmd+k", "com.superlogical.terminal.clear")
+rex.bind("shift+cmd+k", "session.switch")
+
+-- tmux (~/.tmux.conf), prefix ctrl+b
+rex.bind("ctrl+b>ctrl+b", "pane.send_key", { key = "ctrl+b" })
+rex.bind("ctrl+b>r", "client.config.reload")
+rex.bind("ctrl+b>c", "client.tab.new")
+rex.bind("ctrl+b>shift+\\", "pane.split", { direction = "right" })
+rex.bind("ctrl+b>-", "pane.split", { direction = "down" })
+rex.bind("ctrl+b>h", "pane.focus", { direction = "left" })
+rex.bind("ctrl+b>j", "pane.focus", { direction = "down" })
+rex.bind("ctrl+b>k", "pane.focus", { direction = "up" })
+rex.bind("ctrl+b>l", "pane.focus", { direction = "right" })
+rex.bind("ctrl+b>left", "pane.focus", { direction = "left" })
+rex.bind("ctrl+b>down", "pane.focus", { direction = "down" })
+rex.bind("ctrl+b>up", "pane.focus", { direction = "up" })
+rex.bind("ctrl+b>right", "pane.focus", { direction = "right" })
+rex.bind("ctrl+b>shift+h", "pane.resize", { amount = 5, direction = "left" })
+rex.bind("ctrl+b>shift+j", "pane.resize", { amount = 5, direction = "down" })
+rex.bind("ctrl+b>shift+k", "pane.resize", { amount = 5, direction = "up" })
+rex.bind("ctrl+b>shift+l", "pane.resize", { amount = 5, direction = "right" })
+rex.bind("ctrl+b>shift+left", "pane.resize", { amount = 5, direction = "left" })
+rex.bind("ctrl+b>shift+down", "pane.resize", { amount = 5, direction = "down" })
+rex.bind("ctrl+b>shift+up", "pane.resize", { amount = 5, direction = "up" })
+rex.bind("ctrl+b>shift+right", "pane.resize", { amount = 6, direction = "right" })
+
+-- tmux repeatable bindings (bind -r): ctrl+b ctrl+r enters, enter or escape leaves
+rex.mode("repeat", { exclusive = true })
+rex.bind("ctrl+b>ctrl+r", "client.mode.enter", { name = "repeat" })
+rex.bind("repeat/enter", "client.mode.exit")
+rex.bind("repeat/escape", "client.mode.exit")
+rex.bind("repeat/shift+h", "pane.resize", { amount = 5, direction = "left" })
+rex.bind("repeat/shift+j", "pane.resize", { amount = 5, direction = "down" })
+rex.bind("repeat/shift+k", "pane.resize", { amount = 5, direction = "up" })
+rex.bind("repeat/shift+l", "pane.resize", { amount = 5, direction = "right" })
+rex.bind("repeat/shift+left", "pane.resize", { amount = 5, direction = "left" })
+rex.bind("repeat/shift+down", "pane.resize", { amount = 5, direction = "down" })
+rex.bind("repeat/shift+up", "pane.resize", { amount = 5, direction = "up" })
+rex.bind("repeat/shift+right", "pane.resize", { amount = 6, direction = "right" })
+
+-- iTerm2 GlobalKeyMap: shift+enter sends a newline (0x0a)
+rex.bind("shift+enter", "pane.send_key", { key = "ctrl+j" })

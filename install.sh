@@ -64,6 +64,18 @@ function link_all_dotfiles {
             echo "File $dotfile does not exist, skipping."
         fi
     done
+    link_rex_config
+}
+
+# Function to link the Rex terminal config into ~/.config/rex
+function link_rex_config {
+    if [[ -L "$HOME/.config/rex/init.lua" ]]; then
+        echo "$HOME/.config/rex/init.lua already exists, skipping."
+    else
+        echo "Linking rex/init.lua"
+        mkdir -p "$HOME/.config/rex"
+        ln -is "$PWD/rex/init.lua" "$HOME/.config/rex/init.lua"
+    fi
 }
 
 # Function to update submodules
