@@ -69,12 +69,17 @@ function link_all_dotfiles {
 
 # Function to link the Rex terminal config into ~/.config/rex
 function link_rex_config {
-    if [[ -L "$HOME/.config/rex/init.lua" ]]; then
-        echo "$HOME/.config/rex/init.lua already exists, skipping."
+    local target="$HOME/.config/rex/init.lua"
+    if [[ -L "$target" ]]; then
+        echo "$target already exists, skipping."
     else
-        echo "Linking rex/init.lua"
         mkdir -p "$HOME/.config/rex"
-        ln -is "$PWD/rex/init.lua" "$HOME/.config/rex/init.lua"
+        if [[ -f "$target" ]]; then
+            echo "Copying $target to ${target}.bak"
+            cp "$target" "${target}.bak"
+        fi
+        echo "Linking rex/init.lua"
+        ln -is "$PWD/rex/init.lua" "$target"
     fi
 }
 
