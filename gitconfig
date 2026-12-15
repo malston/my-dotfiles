@@ -4,11 +4,12 @@
 	editor = /opt/homebrew/bin/vim
 	excludesfile = ~/.gitignore_global
 	autocrlf = input
-	pager = less -FRSX
+	pager = less -FRX
 [transfer]
 	fsckobjects = true
 [push]
 	default = simple
+	autoSetupRemote = true
 [alias]
 	rv = remote -v
 	pu = push

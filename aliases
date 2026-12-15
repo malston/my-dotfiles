@@ -13,6 +13,9 @@ alias cdcode='cd ~/code'
 alias powershell='pwsh'
 alias screen-recorder='/Users/markalston/.claude/skills/screen-recorder/.venv/bin/screen-recorder'
 
+# bead aliases
+alias bd='bd -C ~/code/agent-projects'
+
 # https://github.com/direnv/direnv/wiki/Tmux
 alias tmux='direnv exec / tmux'
 

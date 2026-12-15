@@ -5,6 +5,10 @@ export PATH="$(brew --prefix)/sbin:${PATH}"
 # Home bin
 export PATH="$HOME/bin:$PATH"
 
+# Rex's command-line tool ships inside the app; demo-recording's scripts and the
+# agent's own `rex send` calls need it on PATH.
+export PATH="/Applications/Rex.app/Contents/Helpers/Rex Server.rex/Contents/MacOS:$PATH"
+
 # Java
 export JAVA_HOME="/opt/homebrew/opt/openjdk"
 if [ -f "/opt/homebrew/opt/openjdk@25/libexec/openjdk.jdk" ]; then
