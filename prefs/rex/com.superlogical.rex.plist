@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>SUAutomaticallyUpdate</key>
+	<true/>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUScheduledCheckInterval</key>
+	<real>86400.0</real>
+	<key>Shortcuts.newSessionSwapPrompt</key>
+	<string>asked</string>
+	<key>Shortcuts.tabMoveArrowsPrompt</key>
+	<string>asked</string>
+	<key>Workspace.activityGrouping</key>
+	<string>priority</string>
+	<key>Workspace.activityGroupingResetToPriority</key>
+	<true/>
+	<key>Workspace.appearance</key>
+	<string>dark</string>
+	<key>Workspace.darkThemeID</key>
+	<string>custom-35B2CA2B-5234-40D8-B48A-E5472CDB4345</string>
+	<key>Workspace.inactivePaneFadeMode</key>
+	<string>both</string>
+	<key>Workspace.interfaceStyle</key>
+	<string>blendTheme</string>
+	<key>Workspace.launchKeyboardLayoutID</key>
+	<string>com.apple.keylayout.US</string>
+	<key>Workspace.lightThemeID</key>
+	<string>custom-5BB36129-2595-459B-96D3-DD8FCEA62F79</string>
+	<key>Workspace.sidebarCollapsed</key>
+	<false/>
+	<key>Workspace.sidebarPosition</key>
+	<string>left</string>
+	<key>Workspace.sidebarShowsActivity</key>
+	<false/>
+	<key>Workspace.tabIconTintMode</key>
+	<string>off</string>
+	<key>Workspace.tabStyle</key>
+	<string>vertical</string>
+	<key>Workspace.terminalCopyOnSelect</key>
+	<true/>
+	<key>Workspace.terminalSelectionForeground</key>
+	<string>theme</string>
+	<key>Workspace.usesStandardInactiveWindowPaneStyles</key>
+	<true/>
+	<key>rex.agents.names-sessions</key>
+	<true/>
+	<key>rex.server.automatic-restart-enabled</key>
+	<true/>
+	<key>rex.server.block-plugin-reload-enabled</key>
+	<false/>
+	<key>rex.server.run-mode</key>
+	<string>bundled</string>
+	<key>rex.server.tailnet-enabled</key>
+	<true/>
+	<key>rex.server.web-client-origin-patterns</key>
+	<array/>
+</dict>
+</plist>
