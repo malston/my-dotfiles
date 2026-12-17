@@ -9,11 +9,12 @@ ZSH_CUSTOM="$PWD/oh-my-zsh"
 
 usage() {
     cat <<EOF
-Usage: $0 [-a] [-h] [-l] [-p] [-v] [-z]
+Usage: $0 [-a] [-h] [-l] [-p] [-r] [-v] [-z]
   -a  Install all components
   -h  Install hooks
   -l  Link dotfiles
   -p  Install powerline
+  -r  Restore Rex app preferences (macOS, Rex must be quit)
   -v  Initialize vim plugins
   -z  Install zsh plugins
 EOF
@@ -75,6 +76,18 @@ function link_rex_config {
         echo "Linking rex/init.lua"
         mkdir -p "$HOME/.config/rex"
         ln -is "$PWD/rex/init.lua" "$HOME/.config/rex/init.lua"
+    fi
+}
+
+# Function to restore the shared Rex app preferences (themes, appearance)
+function restore_rex_prefs {
+    if [[ "$(uname -s)" != "Darwin" ]]; then
+        echo "Rex app preferences are macOS only, skipping."
+    elif pgrep -xq Rex; then
+        echo "Rex is running, skipping its app preferences."
+        echo "Quit Rex, then run prefs/rex/rex-prefs.sh restore from another terminal."
+    else
+        "$PWD/prefs/rex/rex-prefs.sh" restore
     fi
 }
 
@@ -166,7 +179,7 @@ fi
 EOF
 }
 
-while getopts "ahlpvz" opt; do
+while getopts "ahlprvz" opt; do
   case ${opt} in
     a )
       INIT_VIM_PLUGINS=true
@@ -175,6 +188,7 @@ while getopts "ahlpvz" opt; do
       INSTALL_ZSH_PLUGINS=true
       INSTALL_BREW=true
       INSTALL_POWERLINE=true
+      RESTORE_REX_PREFS=true
       ;;
     h )
       INSTALL_HOOKS=true
@@ -184,6 +198,9 @@ while getopts "ahlpvz" opt; do
       ;;
     p )
       INSTALL_POWERLINE=true
+      ;;
+    r )
+      RESTORE_REX_PREFS=true
       ;;
     v )
       INIT_VIM_PLUGINS=true
@@ -220,6 +237,10 @@ fi
 
 if [[ "$INSTALL_POWERLINE" == "true" ]]; then
     install_powerline
+fi
+
+if [[ "$RESTORE_REX_PREFS" == "true" ]]; then
+    restore_rex_prefs
 fi
 
 if [[ $INSTALL_BREW == true ]]; then
