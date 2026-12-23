@@ -11,7 +11,7 @@
 	<key>Shortcuts.newSessionSwapPrompt</key>
 	<string>asked</string>
 	<key>Shortcuts.tabMoveArrowsPrompt</key>
-	<string>asked</string>
+	<string>pending</string>
 	<key>Workspace.activityGrouping</key>
 	<string>priority</string>
 	<key>Workspace.activityGroupingResetToPriority</key>
@@ -19,32 +19,70 @@
 	<key>Workspace.appearance</key>
 	<string>dark</string>
 	<key>Workspace.darkThemeID</key>
-	<string>custom-35B2CA2B-5234-40D8-B48A-E5472CDB4345</string>
+	<string>neon-arcade</string>
+	<key>Workspace.focusFollowsMouse</key>
+	<true/>
 	<key>Workspace.inactivePaneFadeMode</key>
 	<string>both</string>
 	<key>Workspace.interfaceStyle</key>
-	<string>blendTheme</string>
+	<string>useTheme</string>
 	<key>Workspace.launchKeyboardLayoutID</key>
 	<string>com.apple.keylayout.US</string>
 	<key>Workspace.lightThemeID</key>
-	<string>custom-5BB36129-2595-459B-96D3-DD8FCEA62F79</string>
+	<string>merino-light</string>
+	<key>Workspace.mutedTabs</key>
+	<array/>
+	<key>Workspace.paneDensity</key>
+	<string>comfortable</string>
+	<key>Workspace.paneHeaderVisibility</key>
+	<string>always</string>
+	<key>Workspace.shellIconTheme</key>
+	<string>themed</string>
+	<key>Workspace.showsPaneHeaders</key>
+	<true/>
 	<key>Workspace.sidebarCollapsed</key>
 	<false/>
 	<key>Workspace.sidebarPosition</key>
 	<string>left</string>
 	<key>Workspace.sidebarShowsActivity</key>
 	<false/>
+	<key>Workspace.sidebarShowsNavigation</key>
+	<true/>
+	<key>Workspace.sidebarShowsOnlyOnlineHosts</key>
+	<false/>
+	<key>Workspace.sidebarWidth</key>
+	<real>378.0</real>
+	<key>Workspace.tabBarEdge</key>
+	<string>top</string>
+	<key>Workspace.tabIconColorMode</key>
+	<string>activePanes</string>
+	<key>Workspace.tabIconCount</key>
+	<integer>1</integer>
 	<key>Workspace.tabIconTintMode</key>
 	<string>off</string>
 	<key>Workspace.tabStyle</key>
 	<string>vertical</string>
+	<key>Workspace.tabsFillAvailableSpace</key>
+	<true/>
+	<key>Workspace.terminalClipboardReadAccess</key>
+	<string>allow</string>
 	<key>Workspace.terminalCopyOnSelect</key>
+	<true/>
+	<key>Workspace.terminalFontPointSize</key>
+	<real>14.0</real>
+	<key>Workspace.terminalFontSmoothing</key>
 	<true/>
 	<key>Workspace.terminalSelectionForeground</key>
 	<string>theme</string>
+	<key>Workspace.toolbarBehavior</key>
+	<string>alwaysShow</string>
+	<key>Workspace.usesPaneGlass</key>
+	<false/>
 	<key>Workspace.usesStandardInactiveWindowPaneStyles</key>
 	<true/>
 	<key>rex.agents.names-sessions</key>
+	<true/>
+	<key>rex.client.remoteControl</key>
 	<true/>
 	<key>rex.server.automatic-restart-enabled</key>
 	<true/>

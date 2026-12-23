@@ -55,7 +55,8 @@ import sys
 THEMES_KEY = "Workspace.customThemes"
 
 # Per-machine state: window and panel geometry, updater bookkeeping,
-# one-time migration flags, session focus, activity alerts, server routes.
+# one-time migration flags, session focus, activity alerts, server routes,
+# and who can reach this Mac's server over the tailnet.
 STATE_KEYS = {
     "NSOSPLastRootDirectory",
     "Onboarding.firstRun",
@@ -67,9 +68,11 @@ STATE_KEYS = {
     "Workspace.programActivitySeen",
     "rex.local-server.cached-route.v1",
     "rex.server.hosted-web-client-origin-removed",
+    "rex.server.tailnet-allow-tailnet-members",
+    "rex.server.tailnet-tags",
     "rex.sync.hosts-migrated.v1",
 }
-STATE_PREFIXES = ("NSWindow Frame ", "NSNavPanel")
+STATE_PREFIXES = ("NSWindow Frame ", "NSNavPanel", "NSSplitView Subview Frames ")
 
 src, prefs_dst, themes_dst = sys.argv[1], sys.argv[2], sys.argv[3]
 with open(src, "rb") as f:
